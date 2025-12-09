@@ -1,0 +1,4 @@
+from models.specialization import SpecializationModel
+from models.course_item import Course_itemModel
+from db import db
+

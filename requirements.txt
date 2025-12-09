@@ -1,0 +1,6 @@
+flask 
+flask-smorest[swagger]
+python-dotenv
+flask_sqlalchemy
+debugpy
+flask_sqlalchemy
